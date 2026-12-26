@@ -1,8 +1,8 @@
 # Eight Arms, One Ramen Pot — remake
 
-[![make.fun](https://img.shields.io/badge/make.fun-competition-orange)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Python 3](https://img.shields.io/badge/python-3.13-green.svg)](https://www.python.org/)
+[![make.fun](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![rank](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/rizalarkana77/u-bryanphan-eight-arms-one-ramen-pot-918097a0-remake/rank.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![reward](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/rizalarkana77/u-bryanphan-eight-arms-one-ramen-pot-918097a0-remake/reward.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
 
 A snowy night, a glowing yatai stall, and one coral-red octopus in a
 white chef headband doing the work of a whole kitchen crew. All eight
